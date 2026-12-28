@@ -12,6 +12,7 @@ opcache.revalidate_freq = 60
 opcache.fast_shutdown = 1
 opcache.enable_cli = 1
 realpath_cache_ttl = 3600
+serialize_precision = -1
 session.gc_probability = 0
 max_input_vars = 10000
 upload_max_filesize = {{ runtime.php_upload_limit|default('100M') }}
